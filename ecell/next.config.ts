@@ -7,11 +7,11 @@ const nextConfig: NextConfig = {
       beforeFiles: [
         {
           source: "/esummit",
-          destination: "https://esummit-org-gamma.vercel.app/esummit",
+          destination: "https://esummit-org.vercel.app//esummit",
         },
         {
           source: "/esummit/:path*",
-          destination: "https://esummit-org-gamma.vercel.app/esummit/:path*",
+          destination: "https://esummit-org.vercel.app//esummit/:path*",
         },
       ],
     };
