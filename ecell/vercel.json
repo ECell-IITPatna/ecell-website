@@ -6,11 +6,11 @@
     },
     {
       "source": "/esummit",
-      "destination": "https://vercel.app"
+      "destination": "https://esummit-org-gamma.vercel.app/esummit"
     },
     {
       "source": "/esummit/:path*",
-      "destination": "https://vercel.app*"
+      "destination": "https://esummit-org-gamma.vercel.app/esummit/:path*"
     }
   ]
 }
