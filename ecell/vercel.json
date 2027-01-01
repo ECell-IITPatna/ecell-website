@@ -3,6 +3,14 @@
     {
       "source": "/(.*)",
       "destination": "/index.html"
+    },
+    {
+      "source": "/esummit",
+      "destination": "https://vercel.app"
+    },
+    {
+      "source": "/esummit/:path*",
+      "destination": "https://vercel.app*"
     }
   ]
 }
